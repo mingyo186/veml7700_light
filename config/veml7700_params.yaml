@@ -1,0 +1,18 @@
+veml7700_light_node:
+  ros__parameters:
+    # ── Fake Mode ──────────────────────────────────────
+    fake_mode: true             # true: random data, false: real I2C
+
+    # ── I2C Settings ──────────────────────────────────
+    i2c_bus: 1                  # /dev/i2c-1
+    device_address: 0x10        # fixed address (VEML7700)
+
+    # ── Sensor Settings ───────────────────────────────
+    gain: "1x"                  # 1x, 2x, 1/8x, 1/4x
+    integration: "100ms"        # 25ms, 50ms, 100ms, 200ms, 400ms, 800ms
+
+    # ── Publish Rate ────────────────────────────────────
+    publish_rate: 5.0           # Hz
+
+    # ── TF Frame ────────────────────────────────────────
+    frame_id: "light_link"
